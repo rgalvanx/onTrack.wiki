@@ -34,7 +34,6 @@ I can log out of my account and be redirected to a page displaying recent Workou
 So that I can easily log out to keep my information secure.
 
 ## 1. WorkoutPlanner
-___
 Create WorkoutPlanner Posts
 As a logged-in user, I want to be able to post new WorkoutPlanner posts.
 When I'm on the /new-workoutplanner page:
@@ -69,7 +68,6 @@ I can click "Delete" to permanently delete a post I have posted.
 So that when I realize I shouldn't have posted something, I can easily remove it.
 
 ## 2. Comments
-___
 Create Comments
 As a logged-in user, I want to be able to post new comments.
 When I'm on the /workoutplanner page:
@@ -100,7 +98,6 @@ I can click "Delete" to permanently delete a comment I have posted.
 So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 ## 3. Likes
-___
 Liking a WorkoutPlanner Post
 As a logged-in user, I want to be able to like a WorkoutPlanner post.
 When I'm on the /workoutplanner/
