@@ -1,4 +1,5 @@
 # Welcome to the onTrack wiki!
+![Screenshot 2024-11-19 at 12 20 28](https://github.com/user-attachments/assets/14d50334-2b4c-4685-817f-539eb070cadc)
 
 ## Users
 ### Sign Up
